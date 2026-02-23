@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/mbed_Projects/learning/aes/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
